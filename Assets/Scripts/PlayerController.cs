@@ -62,11 +62,14 @@ public class PlayerController : MonoBehaviour
         Bounds bounds = boxCollider.bounds;
         bounds.Expand(skinWidth * -2);
 
-        horizontalRayCount = Mathf.RoundToInt(bounds.size.y / desiredRaySpacing);
-        verticalRayCount = Mathf.RoundToInt(bounds.size.x / desiredRaySpacing);
+        horizontalRayCount = Mathf.RoundToInt(bounds.size.y / desiredRaySpacing) + 1;
+        verticalRayCount = Mathf.RoundToInt(bounds.size.x / desiredRaySpacing) + 1;
 
         horizontalRaySpacing = bounds.size.y / (horizontalRayCount - 1);
         verticalRaySpacing = bounds.size.x / (verticalRayCount - 1);
+
+        Debug.Log($"bounds.size.x: {bounds.size.x}, verticalRayCount: {verticalRayCount}");
+        Debug.Log($"verticalRaySpacing: {verticalRaySpacing}");
     }
 
     void UpdatePlayerCorners()
