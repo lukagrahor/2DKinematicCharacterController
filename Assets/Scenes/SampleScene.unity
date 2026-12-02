@@ -815,6 +815,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4846f8fa83ddcc6468c6f2267b3a9f44, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
+  moveSpeed: 10
   maxJumpHeight: 4
   minJumpHeight: 0.5
   timeToJumpApex: 0.4
